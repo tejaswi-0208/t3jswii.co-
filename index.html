@@ -86,7 +86,7 @@ $('form').onsubmit=async e=>{
   row.append('logo',f?'Yes':'No');
   btn.disabled=true;btn.textContent='Sending…';
   let ok=true;
-  try{await fetch('https://script.google.com/macros/s/AKfycbwfbsw2Q-HOg-ihfzU9WSb4rk4XEV5HidKwMD-r-A6u8OKqKA-HFWL9qbTIPP9GaTtRkQ/exec',{method:'POST',mode:'no-cors',body:row})}catch(err){ok=false}
+  try{await fetch('https://script.google.com/macros/s/AKfycbzbnkNoGMSB0ILI4Rzmo31Zcj5UIes8WvXlL8AIhjW5mjJAO78BoxyYn_FcMSPJtk9K9g/exec',{method:'POST',mode:'no-cors',body:row})}catch(err){ok=false}
   btn.disabled=false;
   btn.textContent=ok?'Request my free sample':'Not sent. Check your internet and tap again';
   if(!ok)return;
